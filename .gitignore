@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.DS_Store
+.idea/
+.vscode/
+# Local analysis output
+out/
+reports/
+report.md
+report.json
+plaintext_candidates.txt
+# Challenge artifacts may contain flags or secrets
+*.pcap
+*.pcapng
+*.zip
+*.7z
+*.rar
+*.dmp
+*.img
+*.iso
